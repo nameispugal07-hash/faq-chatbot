@@ -1,0 +1,106 @@
+[
+  {
+    "question": "How do I create an account?",
+    "answer": "Click 'Sign Up' on the top right, enter your name, email and password, then verify your email link.",
+    "variants": [
+      "How to sign up",
+      "register new account",
+      "join the platform"
+    ]
+  },
+  {
+    "question": "I forgot my password. How can I reset it?",
+    "answer": "Click 'Forgot Password' on the login page. We will email you a reset link valid for 30 minutes.",
+    "variants": [
+      "reset password",
+      "cannot login password lost",
+      "change my password"
+    ]
+  },
+  {
+    "question": "How can I enroll in a course?",
+    "answer": "Open the course page and click 'Enroll Now'. Free courses start instantly; paid courses ask for payment first.",
+    "variants": [
+      "register for a course",
+      "join a class",
+      "how to buy a course"
+    ]
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "We accept credit/debit cards, UPI, net banking and popular wallets.",
+    "variants": [
+      "can I pay with UPI",
+      "do you take credit card",
+      "ways to pay"
+    ]
+  },
+  {
+    "question": "Can I get a refund?",
+    "answer": "Yes. You can request a full refund within 7 days of purchase if you have completed less than 20% of the course.",
+    "variants": [
+      "money back",
+      "cancel my purchase and get money back",
+      "return policy"
+    ]
+  },
+  {
+    "question": "Do I get a certificate after completing a course?",
+    "answer": "Yes. A downloadable certificate is issued once you complete all lessons and pass the final quiz.",
+    "variants": [
+      "will I receive a certificate",
+      "course completion certificate"
+    ]
+  },
+  {
+    "question": "Are the courses available offline?",
+    "answer": "Yes. Use the mobile app's download option to save lessons and watch them without internet.",
+    "variants": [
+      "download lessons",
+      "watch without internet"
+    ]
+  },
+  {
+    "question": "How long do I have access to a course?",
+    "answer": "Once purchased, you get lifetime access to the course and all future updates.",
+    "variants": [
+      "course validity",
+      "does the course expire"
+    ]
+  },
+  {
+    "question": "How do I contact customer support?",
+    "answer": "Email support@learnhub.example or use the Help button in the app. We reply within 24 hours.",
+    "variants": [
+      "talk to support",
+      "help desk email",
+      "customer care number"
+    ]
+  },
+  {
+    "question": "Is there a free trial?",
+    "answer": "Yes. Every new user gets a 7-day free trial with access to selected courses.",
+    "variants": [
+      "try for free",
+      "free demo",
+      "free plan"
+    ]
+  },
+  {
+    "question": "How can I change my email or profile details?",
+    "answer": "Go to Settings > Profile, edit your details and click Save.",
+    "variants": [
+      "update my profile",
+      "edit my name or email"
+    ]
+  },
+  {
+    "question": "How do I delete my account?",
+    "answer": "Go to Settings > Account > Delete Account. This permanently removes your data and cannot be undone.",
+    "variants": [
+      "close my account",
+      "remove my data",
+      "deactivate account"
+    ]
+  }
+]

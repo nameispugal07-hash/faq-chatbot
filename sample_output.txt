@@ -1,0 +1,28 @@
+You    : how to reset my password
+FAQ Bot: Click 'Forgot Password' on the login page. We will email you a reset link valid for 30 minutes.
+         [matched: I forgot my password. How can I reset it? | score=1.00]
+
+You    : can i get my money back
+FAQ Bot: Yes. You can request a full refund within 7 days of purchase if you have completed less than 20% of the course.
+         [matched: Can I get a refund? | score=1.00]
+
+You    : do you take UPI payments
+FAQ Bot: We accept credit/debit cards, UPI, net banking and popular wallets.
+         [matched: What payment methods do you accept? | score=0.34]
+
+You    : will i get a certificate
+FAQ Bot: Yes. A downloadable certificate is issued once you complete all lessons and pass the final quiz.
+         [matched: Do I get a certificate after completing a course? | score=0.60]
+
+You    : can I watch lessons without internet
+FAQ Bot: Yes. Use the mobile app's download option to save lessons and watch them without internet.
+         [matched: Are the courses available offline? | score=0.80]
+
+You    : how do I talk to support
+FAQ Bot: Email support@learnhub.example or use the Help button in the app. We reply within 24 hours.
+         [matched: How do I contact customer support? | score=1.00]
+
+You    : what is the weather today
+FAQ Bot: Sorry, I couldn't find an answer to that. Try rephrasing or contact support.
+         [matched: None | score=0.00]
+
