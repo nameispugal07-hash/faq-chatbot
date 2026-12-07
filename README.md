@@ -23,9 +23,9 @@ Topic: **LearnHub**, an online course platform (12 FAQs).
 ## How to run
 ```bash
 pip install -r requirements.txt
-python chatbot.py        # terminal chatbot
-python app.py            # web UI -> http://127.0.0.1:5000
-python test_chatbot.py   # sample test questions
+python chatbot.py     
+python app.py           
+python test_chatbot.py   
 ```
 
 ## Sample conversation
